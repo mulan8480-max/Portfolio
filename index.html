@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jess Torres | Portfolio</title>
+    <style>
+        /* This is the CSS (the "paint" and layout of your website) */
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-color: #38bdf8;
+            --accent-hover: #7dd3fc;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Hero Section */
+        header {
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-color);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+
+        /* About Section */
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--card-bg);
+            padding-bottom: 0.5rem;
+            color: var(--text-color);
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        /* Projects Grid */
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid #334155;
+            transition: transform 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .project-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent-color);
+        }
+
+        .tech-tag {
+            display: inline-block;
+            background-color: #0f172a;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            margin-right: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Contact Section */
+        .contact-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+            text-decoration: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(56, 189, 248, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- HERO SECTION -->
+        <header>
+            <!-- EDIT THIS: Your Name -->
+            <h1>Jess Torres</h1>
+            <!-- EDIT THIS: Your Title -->
+            <p>Aspiring Developer & Tech Enthusiast</p>
+        </header>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About Me</h2>
+            <!-- EDIT THIS: Your Story -->
+            <p>
+                Welcome to my corner of the web! I am a hands-on learner who loves exploring how software works behind the scenes. 
+                Whether I'm writing scripts or diving into security concepts, I enjoy the challenge of building, breaking, and improving things.
+            </p>
+            <p>
+                Right now, I am focusing on building my programming foundations and learning how to take simple terminal logic and turn it into real-world applications.
+            </p>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            
+            <!-- Project 1 -->
+            <div class="project-card">
+                <!-- EDIT THIS: Project Title -->
+                <h3>Mastermind Mania</h3>
+                <!-- EDIT THIS: Project Description -->
+                <p>
+                    A terminal-based logic game built to challenge players to break a hidden code. 
+                    This project helped me master key programming concepts like conditional logic, loops, and state management.
+                </p>
+                <div>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Logic Design</span>
+                    <span class="tech-tag">CLI</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" style="text-align: center;">
+            <h2>Get In Touch</h2>
+            <p>I am always open to discussing tech, collaborating on small projects, or just chatting about code!</p>
+            <div class="contact-links">
+                <!-- EDIT THIS: Replace with your actual email or social links -->
+                <a href="mailto:your.email@example.com" class="btn">Email Me</a>
+                <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
